@@ -1,9 +1,11 @@
 pySCF demo
 
-Colab/jupyter notebook using DFT to determine/plot energies/orbitals of organics and IR spectra of some transition metal complexes...
+Colab/jupyter notebook using pySCF
+
+basic DFT to determine/plot energies/orbitals of organics and IR spectra of some transition metal complexes...
 
 >[!NOTE]
->I made this 1,000 years ago to share and havent looked at it for a while so take everything with a grain of salt..
+>I made this 1,000 years ago to share and haven't looked at it for a while so take everything with a grain of salt..
 
 >[!CAUTION]
 >Plotting and writing MO's sourced directly from: 
